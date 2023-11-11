@@ -19,4 +19,66 @@ I initialized the project using the generic NEXT.JS setup terminal command:
 
 Then I named it "ys-portfolio", and configured it to my liking:
 ![Screenshot_1](https://github.com/schouppeyoran/ys-portfolio/assets/107991501/3de9d0d4-66dd-4618-9a44-6a4228dca466)
+Now I have a NEXT.JS template app which already accommodates for the use of TypeScript, ESLint, and Tailwind.
+The default file structure of the template app looks like this:
+![Screenshot_2](https://github.com/schouppeyoran/ys-portfolio/assets/107991501/20442da5-ae0d-4f94-930f-818c7bd04772)
+I'm going to go ahead and strip it down a little. I'll make the following changes:
+ --- PUT THIS IN LATER I CAN'T BE BOTHERED FIGURING OUT HOW TO STRIP IT DOWN TO ITS TIGHTY WHITIES RIGHT NOW ---
 
+### Setting up ESLint
+I was provided with a .eslintrc.json file by create-next-app. I changed its contents to the following:
+`
+{
+  "extends": [
+    "next/core-web-vitals",
+    "eslint:recommended",
+    "plugin:react/recommended",
+    "plugin:jsx-a11y/recommended",
+    "plugin:import/errors",
+    "plugin:import/warnings",
+    "prettier"
+  ],
+  "plugins": ["react", "jsx-a11y", "import"],
+  "parserOptions": {
+    "ecmaVersion": 2021,
+    "sourceType": "module",
+    "ecmaFeatures": {
+      "jsx": true
+    }
+  },
+  "env": {
+    "browser": true,
+    "node": true,
+    "es2021": true
+  },
+  "rules": {
+    // Add your project-specific rules here
+  },
+  "settings": {
+    "react": {
+      "version": "detect"
+    }
+  }
+}
+`
+
+This updated .eslintrc.json configuration extends Next.js, ESLint, React, and Prettier configurations to enforce best practices, consistent code formatting, and accessibility. It sets ECMAScript version to 2021, enables JSX parsing, and supports both browser and Node.js environments. The configuration is adaptable, allowing for additional project-specific rules.
+
+I also installed the VSCode ESLint extension to have the code formatted everytime I save.
+
+### Setting up Prettier
+I installed the Prettier - Code formatter extension and then made a ".prettierrc" file in the root directory with the following contents to have the code formatted to industry standards for web development:
+`
+{
+  "semi": false, // Do not use semicolons at the end of statements
+  "singleQuote": true, // Use single quotes instead of double quotes
+  "printWidth": 80, // Specify the line length that Prettier will wrap code at
+  "tabWidth": 2, // Specify the number of spaces per indentation-level
+  "trailingComma": "all", // Add a trailing comma wherever possible
+  "bracketSpacing": true, // Add spaces inside curly braces
+  "jsxBracketSameLine": false, // Put the > of a multi-line JSX element at the end of the last line
+  "arrowParens": "avoid", // Omit parentheses around a sole arrow function parameter
+  "endOfLine": "auto" // Use the operating system's default line ending
+}
+
+`
