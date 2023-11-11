@@ -18,10 +18,14 @@ I initialized the project using the generic NEXT.JS setup terminal command:
 > npx create-next-app@latest 
 
 Then I named it "ys-portfolio", and configured it to my liking:
+
 ![Screenshot_1](https://github.com/schouppeyoran/ys-portfolio/assets/107991501/3de9d0d4-66dd-4618-9a44-6a4228dca466)
+
 Now I have a NEXT.JS template app which already accommodates for the use of TypeScript, ESLint, and Tailwind.
 The default file structure of the template app looks like this:
+
 ![Screenshot_2](https://github.com/schouppeyoran/ys-portfolio/assets/107991501/20442da5-ae0d-4f94-930f-818c7bd04772)
+
 I'm going to go ahead and strip it down a little. I'll make the following changes:
  --- PUT THIS IN LATER I CAN'T BE BOTHERED FIGURING OUT HOW TO STRIP IT DOWN TO ITS TIGHTY WHITIES RIGHT NOW ---
 
