@@ -27,6 +27,7 @@ I'm going to go ahead and strip it down a little. I'll make the following change
 
 ### Setting up ESLint
 I was provided with a .eslintrc.json file by create-next-app. I changed its contents to the following:
+
 `
 {
   "extends": [
@@ -62,12 +63,14 @@ I was provided with a .eslintrc.json file by create-next-app. I changed its cont
 }
 `
 
+
 This updated .eslintrc.json configuration extends Next.js, ESLint, React, and Prettier configurations to enforce best practices, consistent code formatting, and accessibility. It sets ECMAScript version to 2021, enables JSX parsing, and supports both browser and Node.js environments. The configuration is adaptable, allowing for additional project-specific rules.
 
 I also installed the VSCode ESLint extension to have the code formatted everytime I save.
 
 ### Setting up Prettier
 I installed the Prettier - Code formatter extension and then made a ".prettierrc" file in the root directory with the following contents to have the code formatted to industry standards for web development:
+
 `
 {
   "semi": false, // Do not use semicolons at the end of statements
@@ -80,5 +83,4 @@ I installed the Prettier - Code formatter extension and then made a ".prettierrc
   "arrowParens": "avoid", // Omit parentheses around a sole arrow function parameter
   "endOfLine": "auto" // Use the operating system's default line ending
 }
-
 `
