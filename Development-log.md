@@ -16,3 +16,6 @@ I feel this tech stack will be a good expansion on my knowledge base. Excited to
 ### Setting up the project
 I initialized the project using the generic NEXT.JS setup terminal command:
 > npx create-next-app@latest
+Then I named it "ys-portfolio", and configured it to my liking:
+![Screenshot_1](https://github.com/schouppeyoran/ys-portfolio/assets/107991501/3de9d0d4-66dd-4618-9a44-6a4228dca466)
+
