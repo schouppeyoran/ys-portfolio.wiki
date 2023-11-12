@@ -88,3 +88,10 @@ I installed the Prettier - Code formatter extension and then made a ".prettierrc
   "endOfLine": "auto" // Use the operating system's default line ending
 }
 `
+
+### Setting up Husky
+--- DO THIS LATER ---
+
+### Other Extensions
+I also added the following extensions to the VSCode profile:
+1. 
